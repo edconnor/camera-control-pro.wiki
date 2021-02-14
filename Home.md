@@ -2,6 +2,6 @@ Welcome to the camera-control-pro wiki!
 
 Object instantiation sequence
 
-CameraObject
-NikonManager
-CameraObject.awakeFromNib()
+1. CameraObject
+2. NikonManager
+3. CameraObject.awakeFromNib()
